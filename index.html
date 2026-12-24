@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veilscribe — Privacy Policy</title>
+<style>
+body{margin:0;background:#f6f5f0;color:#16181d;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Liberation Sans",Arial,sans-serif;line-height:1.65}
+main{max-width:760px;margin:40px auto;background:#fffdf8;border:1px solid #e7e4dc;border-radius:16px;padding:44px 52px}
+h1{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:34px;margin:0 0 8px}
+h2{font-size:19px;margin:34px 0 10px;padding-top:16px;border-top:1px solid #ece9e0}
+p,li{font-size:15px} code{background:#f1efe9;padding:1px 5px;border-radius:5px;font-size:.9em}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+th,td{border:1px solid #e3e1da;padding:8px 10px;text-align:left} th{background:#f5f3ec}
+a{color:#3f3ac9}
+@media(max-width:700px){main{margin:0;border-radius:0;padding:28px 20px}}
+</style></head><body><main><h1>Veilscribe Privacy Policy</h1>
+<p><strong>Effective date:</strong> 24 December 2026 · <strong>Applies to:</strong> the Veilscribe Chrome extension (&quot;the extension&quot;) and this website.</p>
+<h2>The short version</h2>
+<p>Veilscribe runs <strong>entirely on your computer</strong>. It does not collect, transmit, store on any server, sell or share your conversations, personal data, or usage.</p>
+<h2>What the extension does with your data</h2>
+<p>1. <strong>When you click the Veilscribe icon</strong>, the extension reads the conversation visible on the active tab (ChatGPT, Claude, Gemini) — or the text you selected / the main article on another page — using a temporary permission granted by Chrome for that tab only (<code>activeTab</code>).</p>
+<p>2. The text is converted, scanned for common sensitive patterns and masked <strong>in memory, inside your browser</strong>.</p>
+<p>3. Files you export (Markdown, the Safe Record HTML/PDF) are saved <strong>wherever you choose on your own device</strong>.</p>
+<p>4. Your settings (mask style, custom terms, license key, the last generated record) are stored locally in this browser profile using <code>chrome.storage.local</code>. They are not synced to any account. Removing the extension or clearing browser data deletes them.</p>
+<h2>What the extension does NOT do</h2>
+<ul>
+<li>No servers, no APIs, no cloud processing, no analytics, no crash reporting, no advertising, no cookies, no fingerprinting.</li>
+<li><strong>No network requests of any kind</strong> are made by the extension. Your conversations, prompts, exports and settings never leave your browser.</li>
+<li>No background script runs; nothing is read until you click the icon.</li>
+<li>No page content is modified and no persistent content script is installed.</li>
+</ul>
+<h2>Permissions and why</h2>
+<table><thead><tr><th>Permission</th><th>Purpose</th></tr></thead><tbody>
+<tr><td><code>activeTab</code></td><td>Read the current tab only after you click the toolbar icon</td></tr>
+<tr><td><code>scripting</code></td><td>Inject the small read-only reader into that tab to collect the visible conversation</td></tr>
+<tr><td><code>storage</code></td><td>Keep your settings, license key and last record locally</td></tr>
+</tbody></table>
+<p>No host permissions (no &quot;read and change all your data on all websites&quot;) are requested.</p>
+<h2>License keys and purchases</h2>
+<p>Pro licenses are sold by <strong>Payhip</strong> (checkout by PayPal/card). Payhip processes your purchase and email; the seller receives the order details Payhip normally provides (email address, order reference). The extension itself <strong>validates your license key offline</strong> with a public cryptographic key — it never contacts the seller or Payhip to activate. Your key is stored locally.</p>
+<h2>Limited Use statement</h2>
+<p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the <strong>Limited Use</strong> requirements. Veilscribe processes page content only to provide its single user-facing feature (the export you requested) and does not transfer, sell, or use it for advertising or any unrelated purpose.</p>
+<h2>Your controls</h2>
+<ul>
+<li><strong>Export</strong> any conversation yourself at any time; files are yours.</li>
+<li><strong>Clear</strong> custom terms/settings data with the &quot;Remove license&quot; control or by removing the extension.</li>
+<li><strong>Uninstall</strong> the extension at any time — local data is deleted with the extension profile data.</li>
+</ul>
+<h2>Honest limits</h2>
+<p>Pattern-based detection can miss unusual identifiers or context-dependent secrets. Please review the masked preview before sharing. The extension&#x27;s output only removes what it detected; you remain responsible for what you choose to share.</p>
+<h2>Children</h2>
+<p>Not directed to children under 13. The extension does not knowingly collect information from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted at this address with an updated effective date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy or the extension: <strong><a href="mailto:junghs2288@gmail.com">junghs2288@gmail.com</a></strong>.</p>
+<p><em>Veilscribe is an independent product and is not affiliated with, endorsed by or sponsored by OpenAI, Anthropic or Google. ChatGPT, Claude and Gemini are trademarks of their respective owners.</em></p></main></body></html>
